@@ -1,0 +1,7 @@
+title: "2k+1 Edge-Flip Connectivity"
+description: "k=2、3 时，将 k-边连通定向的边翻转图连通性条件从 2k+2 改进为 2k+1。"
+url: "https://the-heart-of-karenin.github.io"
+baseurl: "/2k-plus-1-edge-flips"
+markdown: kramdown
+kramdown:
+  input: GFM
