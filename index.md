@@ -37,7 +37,8 @@ For $k\in\lbrace 2,3\rbrace$, I claim that for every $(2k+1)$-edge-connected und
 4. 最后执行：git push
 -->
 
-*玩原神玩的。蹦蹦炸弹！*
+玩原神玩的。等原神剧情更新到打天理了我就放出来。  
+具体地，原问题可以化归为2k+1正则图上的性质。之后的分析是可做的(for小的k)。
 
 ---
 
