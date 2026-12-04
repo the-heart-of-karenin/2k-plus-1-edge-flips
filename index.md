@@ -37,7 +37,7 @@ For $k\in\lbrace 2,3\rbrace$, I claim that for every $(2k+1)$-edge-connected und
 4. 最后执行：git push
 -->
 
-*待补充。*
+*玩原神玩的。蹦蹦炸弹！*
 
 ---
 
