@@ -4,7 +4,7 @@ title: "k=2,3 时将 2k+2 改进为 2k+1：定向边翻转图的连通性"
 description: "对 arXiv:2110.11585 的改进声明：当 k=2、3 时，对于每个 (2k+1)-边连通无向图，其 k-边连通定向的边翻转图是连通的。"
 ---
 
-# 将 \(2k+2\) 改进为 \(2k+1\)：\(k=2,3\) 的定向边翻转图
+# 将 $2k+2$ 改进为 $2k+1$：$k=2,3$ 的定向边翻转图
 
 > **结果声明**　首次公开：2026 年 12 月 4 日。证明思路与详细论证将在后续版本补充。
 
@@ -12,26 +12,26 @@ description: "对 arXiv:2110.11585 的改进声明：当 k=2、3 时，对于每
 
 Ito 等人在论文 [*Monotone edge flips to an orientation of maximum edge-connectivity à la Nash-Williams*](https://arxiv.org/abs/2110.11585)（arXiv:2110.11585）中证明了：
 
-> 若无向图 \(G\) 是 \((2k+2)\)-边连通的，则 \(G\) 的 \(k\)-边连通定向所构成的边翻转图是连通的。
+> 若无向图 $G$ 是 $(2k+2)$-边连通的，则 $G$ 的 $k$-边连通定向所构成的边翻转图是连通的。
 
 ## 我的改进声明
 
-我声称证明：当 \(k=2\) 或 \(k=3\) 时，上述充分条件可以减弱为 **\(G\) 是 \((2k+1)\)-边连通的**，而结论保持不变。具体而言：
+我声称证明：当 $k=2$ 或 $k=3$ 时，上述充分条件可以减弱为 **$G$ 是 $(2k+1)$-边连通的**，而结论保持不变。具体而言：
 
-- 当 \(k=2\) 时，将边连通性要求从 \(6\) 降至 \(5\)；
-- 当 \(k=3\) 时，将边连通性要求从 \(8\) 降至 \(7\)。
+- 当 $k=2$ 时，将边连通性要求从 $6$ 降至 $5$；
+- 当 $k=3$ 时，将边连通性要求从 $8$ 降至 $7$。
 
 这一改进并非对原结果的平凡改写。
 
 ### English summary
 
-For \(k\in\{2,3\}\), I claim that for every \((2k+1)\)-edge-connected undirected graph \(G\), the edge-flip graph of its \(k\)-edge-connected orientations is connected. This improves the \((2k+2)\)-edge-connectivity sufficient condition in [arXiv:2110.11585](https://arxiv.org/abs/2110.11585).
+For $k\in\lbrace 2,3\rbrace$, I claim that for every $(2k+1)$-edge-connected undirected graph $G$, the edge-flip graph of its $k$-edge-connected orientations is connected. This improves the $(2k+2)$-edge-connectivity sufficient condition in [arXiv:2110.11585](https://arxiv.org/abs/2110.11585).
 
 ## 证明思路
 
 <!--
 后续编辑说明：
-1. 在下方直接书写 Markdown；行内公式使用 \( ... \)，独立公式使用 $$ ... $$。
+1. 在下方直接书写 Markdown；行内公式使用 $ ... $，独立公式使用 $$ ... $$。
 2. 保存后执行：git add index.md
 3. 再执行：git commit -m "补充证明思路"
 4. 最后执行：git push
@@ -41,4 +41,4 @@ For \(k\in\{2,3\}\), I claim that for every \((2k+1)\)-edge-connected undirected
 
 ---
 
-**关键词：** 边翻转图；边连通定向；\(2k+1\)-边连通；Nash–Williams；edge-flip graph; \(k\)-edge-connected orientations; \((2k+1)\)-edge-connected graph; arXiv:2110.11585。
+**关键词：** 边翻转图；边连通定向；$2k+1$-边连通；Nash–Williams；edge-flip graph; $k$-edge-connected orientations; $(2k+1)$-edge-connected graph; arXiv:2110.11585。
