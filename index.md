@@ -42,4 +42,4 @@ For $k\in\lbrace 2,3\rbrace$, I claim that for every $(2k+1)$-edge-connected und
 
 ---
 
-**关键词：** 边翻转图；边连通定向；$2k+1$-边连通；Nash–Williams；edge-flip graph; $k$-edge-connected orientations; $(2k+1)$-edge-connected graph; arXiv:2110.11585。
+**关键词：** 边翻转图；边连通定向；$2k+1$-边连通；Nash–Williams；edge-flip graph; $k$-edge-connected orientations; $(2k+1)$-edge-connected graph; graph connectivity; arXiv:2110.11585。
