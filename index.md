@@ -43,6 +43,8 @@ For $k\in\lbrace 2,3\rbrace$, I claim that for every $(2k+1)$-edge-connected und
 
 神了，妈的，写完这个文件之后几天就有人在arxiv上挂出了一个解答，而且比gpt生成的证明要简单很多。妈的
 
+气笑了，那我他妈不是白跑了吗，我的200多软妹币啊！！！
+
 ---
 
 **关键词：** 边翻转图；边连通定向；$2k+1$-边连通；Nash–Williams；edge-flip graph; $k$-edge-connected orientations; $(2k+1)$-edge-connected graph; graph connectivity; arXiv:2110.11585。
